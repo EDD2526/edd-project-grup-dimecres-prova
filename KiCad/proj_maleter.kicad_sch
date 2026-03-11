@@ -2,9 +2,51 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid 7dd938a6-d68d-4eb8-8c49-9ab63d3086aa)
+	(uuid "7dd938a6-d68d-4eb8-8c49-9ab63d3086aa")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 50.8 34.29)
+		(size 29.21 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "be620380-3244-4078-8de9-52be24d43333")
+		(property "Sheetname" "micro"
+			(at 50.8 33.5784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "micro.kicad_sch"
+			(at 50.8 70.4346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj_maleter"
+				(path "/7dd938a6-d68d-4eb8-8c49-9ab63d3086aa"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
