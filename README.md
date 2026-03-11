@@ -1,13 +1,13 @@
-# Projecte XXXXXXXXXXXXX
+# Projecte Prova eines
 
->**Autors:** 
->**Versió: **
+>**Autors:** Joan Canals 
+>**Versió: ** v0.0.1
 
 ----------
 
 ## Objectiu
 
->PCB per ...
+>PCB per discrutar
 
 
 ## Diagrama de blocs
